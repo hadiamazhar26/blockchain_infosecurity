@@ -1,0 +1,154 @@
+{
+  "model": "HADL-BC-IDS (proposed)",
+  "table_style": "multiclass_like_paper_table4",
+  "per_class": [
+    {
+      "Class": "DDoS",
+      "Accuracy_pct": 100.0,
+      "Precision_pct": 99.94,
+      "Recall_pct": 100.0,
+      "Fscore_pct": 99.97,
+      "MCC": 0.9979,
+      "Support": 3441
+    },
+    {
+      "Class": "Normal",
+      "Accuracy_pct": 0.0,
+      "Precision_pct": 0.0,
+      "Recall_pct": 0.0,
+      "Fscore_pct": 0.0,
+      "MCC": 0.0,
+      "Support": 4
+    },
+    {
+      "Class": "Reconnaissance",
+      "Accuracy_pct": 100.0,
+      "Precision_pct": 99.64,
+      "Recall_pct": 100.0,
+      "Fscore_pct": 99.82,
+      "MCC": 0.9979,
+      "Support": 555
+    },
+    {
+      "Class": "Theft",
+      "Accuracy_pct": 0.0,
+      "Precision_pct": 0.0,
+      "Recall_pct": 0.0,
+      "Fscore_pct": 0.0,
+      "MCC": 0.0,
+      "Support": 0
+    }
+  ],
+  "average_weighted": {
+    "row_label": "Average (weighted)",
+    "Accuracy_pct": 99.9,
+    "Precision_pct": 99.8,
+    "Recall_pct": 99.9,
+    "Fscore_pct": 99.85,
+    "MCC": 0.9958
+  },
+  "average_macro": {
+    "row_label": "Average (macro)",
+    "Accuracy_pct": 66.67,
+    "Precision_pct": 66.53,
+    "Recall_pct": 66.67,
+    "Fscore_pct": 66.6,
+    "MCC": 0.499
+  },
+  "summary_metrics": {
+    "overall_accuracy_pct": 99.9,
+    "weighted_precision_pct": 99.8,
+    "weighted_recall_pct": 99.9,
+    "weighted_fscore_pct": 99.85,
+    "mcc_multiclass": 0.9958,
+    "macro_precision_pct": 66.53,
+    "macro_recall_pct": 66.67,
+    "macro_fscore_pct": 66.6
+  },
+  "confusion_matrix": [
+    [
+      3441,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      555,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "class_names": [
+    "DDoS",
+    "Normal",
+    "Reconnaissance",
+    "Theft"
+  ],
+  "extra": {
+    "data_file": "c:\\Users\\HP\\Desktop\\infosec\\data\\archive\\bot_iot_subset.csv",
+    "train_n_original": 16000,
+    "train_n_after_smote": 55060,
+    "test_n": 4000,
+    "selected_feature_count": 5,
+    "selected_features": [
+      "max",
+      "TnP_PSrcIP",
+      "TnP_PerProto",
+      "TnP_Per_Dport",
+      "N_IN_Conn_P_DstIP"
+    ],
+    "feature_selection_time_s": 0.5097,
+    "federated_training_time_s": 9.6293,
+    "inference_time_s": 0.033692,
+    "blockchain_log_time_s": 0.0,
+    "comparative_models_table5_style": [
+      {
+        "Model": "HADL-BC-IDS (Proposed)",
+        "Accuracy_pct": 99.9,
+        "Precision_pct": 99.8,
+        "Recall_pct": 99.9,
+        "Fscore_pct": 99.85
+      },
+      {
+        "Model": "Random Forest",
+        "Accuracy_pct": 99.92,
+        "Precision_pct": 99.93,
+        "Recall_pct": 99.92,
+        "Fscore_pct": 99.9
+      },
+      {
+        "Model": "SVM",
+        "Accuracy_pct": 99.95,
+        "Precision_pct": 99.95,
+        "Recall_pct": 99.95,
+        "Fscore_pct": 99.94
+      },
+      {
+        "Model": "KNN",
+        "Accuracy_pct": 99.9,
+        "Precision_pct": 99.8,
+        "Recall_pct": 99.9,
+        "Fscore_pct": 99.85
+      }
+    ],
+    "processing_time_table6_style_s": {
+      "HADL-BC-IDS (Proposed)": 9.663,
+      "Random Forest": 0.1414,
+      "SVM": 0.0992,
+      "KNN": 0.3436
+    }
+  }
+}
